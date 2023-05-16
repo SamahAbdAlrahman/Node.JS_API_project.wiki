@@ -515,7 +515,7 @@ app.delete('/api/deleteApplications/:fullname/:job_id', (req, res) => {
   });
 
 
-  **//AllApplications**
+  **// search All Applications**
 
   app.get('/api/searchAllApplications/:fullname', (req, res) => {
 
@@ -534,7 +534,7 @@ app.delete('/api/deleteApplications/:fullname/:job_id', (req, res) => {
   });
 
 
-  //بحث عن وظيفة معينة
+  **//Search for a job that has been applied for**
 
   app.get('/api/searchApplication/:fullname/:job_id', (req, res) => {
 
