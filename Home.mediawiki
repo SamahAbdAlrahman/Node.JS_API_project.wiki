@@ -1,11 +1,21 @@
- ### in this project we create a backend API for a job board platform.
+in this project we created a backend API for a jobs platform.
 
-###  We use Postman to check the app( test, and document APIs) .and  visual studio code as open-source code editor.
+We use Postman to check the app( test, and document APIs) .and  visual studio code as open-source code editor.
 
-### And use Node js as framwork ( Node.js uses JavaScript, a widely adopted programming language that is easy to learn and deal with it).
+ And use Node.js as framwork ( Node.js uses JavaScript, a widely adopted programming language that is easy to learn and deal with it).
 
-### We use MYSQL database to implement basic CRUD operations to enable the creation, retrieval, update, and deletion of job listings, and job applications.
-and we use SOLID principle 
+We use MYSQL database to implement basic CRUD operations to enable the creation, retrieval, update, and deletion of job listings, and job applications.
 
-In this project, pepole will be able to sign up, log in and log out. Employees can add jobs to the job list, delete them, modify them, and display the entire list. Job seekers will be able to view the job list and search for a specific job by name, id, address, or salary range. They will also be able to apply for jobs, delete their application, view the jobs they have applied to, and search for them.
+We use the SOLID principle
+Functions have been separated by functions that are similar in function
+Names are used to indicate what each thing does
+use SRP by splitting into files according to what everything does, for example the database code is separated into a separate folder 'database' , file 'connection.js'
 
+Our project represents an employment office. Managers can create an account for them on this platform and log in and log out. The manager has access rights if he is logged in with a correct account.
+If he is a logged in manager, he can add new jobs on the platform, modify existing jobs on the platform, delete jobs, and also view applications
+
+Persons looking for work can see the jobs on the platform and apply for them after filling in the data, and they can also modify or delete this application.
+The applicant can search for a specific job, and he can view all the jobs he applied for
+It can search with many filters (by job name, location, Range salary)
+
+Everyone (managers or job seekers) can retrieve jobs on the platform
