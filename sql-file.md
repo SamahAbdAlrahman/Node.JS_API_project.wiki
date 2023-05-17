@@ -3,7 +3,7 @@
 -- https://www.phpmyadmin.net/
 --
 -- Host: 127.0.0.1
--- Generation Time: May 16, 2023 at 10:14 PM
+-- Generation Time: May 17, 2023 at 10:00 PM
 -- Server version: 10.4.28-MariaDB
 -- PHP Version: 8.0.28
 
@@ -47,10 +47,8 @@ CREATE TABLE `applicant` (
 
 INSERT INTO `applicant` (`idApplicant`, `fullname`, `address`, `age`, `ScientificQualification`, `MobileNumber`, `email`, `priorExperiences`, `moreDetails`, `job_id`, `jobApplicantName`) VALUES
 (3, 'samah saeed', 'salfet', 21, 'eng', '0599', 'tt@gmail.com', 'no', 'no', 3, 'hardware eng'),
-(4, 'samah saeed', 'salfet', 21, 'eng', '0599', 'tt@gmail.com', 'no', 'no', 11, 'maketing'),
-(5, 'samah saeed', 'salfet', 21, 'eng', '0599', 'tt@gmail.com', 'no', 'no', 11, 'maketing'),
-(6, 'samah saeed', 'salfet', 21, 'eng', '0599', 'tt@gmail.com', 'no', 'no', 12, 'Home service'),
-(7, 'samah saeed', 'ioh', 2, 'en97g', '0599', 'tedet@gmail.com', 'tttttttttttttttttttttttt', 'no', 15, 'Cosmetic doctor');
+(6, 'samah saeed', 'salfet', 21, 'eng', '0599', 'tt@gmail.com', 'no', 'no', 12, 'y12'),
+(7, 'samah saeed', 'updateApplications', 2, '34', '34', 'tr', 'tt', 'gtrrrrrrrrrrrrrrr', 1, 'Software Engineer');
 
 -- --------------------------------------------------------
 
@@ -75,11 +73,9 @@ INSERT INTO `jobs` (`id`, `jname`, `jaddress`, `jsalary`) VALUES
 (3, 'hardware eng', 'qlqeleah', '2000'),
 (4, 'civil engineer', 'jennen', '1000'),
 (10, 'private teacher', 'online!', '9000'),
-(11, 'maketing', 'nabluse-rafedea', '700'),
-(12, 'Home service', 'ramallah', '3500'),
+(12, 'y12', 'nablus rafedia', 'undefined'),
 (13, 'marketing', 'Nablus', '1000'),
-(14, 'online marketing', 'online ', '500'),
-(15, 'Cosmetic doctor', 'Tulkarm', '30000');
+(14, 'online marketing', 'online ', '500');
 
 -- --------------------------------------------------------
 
@@ -103,7 +99,35 @@ INSERT INTO `manager` (`mid`, `mname`, `mpass`) VALUES
 (3, 'smsm', 'smsm123'),
 (4, 'yzan18', '1234'),
 (5, 'misam', '***'),
-(6, 'misam_k', 'mis123');
+(6, 'misam_k', 'mis123'),
+(7, 'misam222222222', '***');
+
+-- --------------------------------------------------------
+
+--
+-- Table structure for table `searched_jobs`
+--
+
+CREATE TABLE `searched_jobs` (
+  `id` int(11) NOT NULL,
+  `job_name` varchar(255) NOT NULL,
+  `search_date` date DEFAULT curdate(),
+  `applicant_fullname` varchar(255) DEFAULT NULL
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+
+--
+-- Dumping data for table `searched_jobs`
+--
+
+INSERT INTO `searched_jobs` (`id`, `job_name`, `search_date`, `applicant_fullname`) VALUES
+(1, '12', '2023-05-17', NULL),
+(2, 'y12', '2023-05-17', NULL),
+(3, 'hardware eng', '2023-05-17', NULL),
+(4, 'hardware eng', '2023-05-17', 'samah saeed'),
+(5, 'hardware eng', '2023-05-17', 'samah saeed'),
+(6, 'Software Engineer', '2023-05-17', 'samah saeed'),
+(7, 'civil engineer', '2023-05-17', 'samah saeed'),
+(8, 'hardware eng', '2023-05-17', 'samah saeed');
 
 --
 -- Indexes for dumped tables
@@ -129,6 +153,12 @@ ALTER TABLE `manager`
   ADD PRIMARY KEY (`mid`);
 
 --
+-- Indexes for table `searched_jobs`
+--
+ALTER TABLE `searched_jobs`
+  ADD PRIMARY KEY (`id`);
+
+--
 -- AUTO_INCREMENT for dumped tables
 --
 
@@ -136,13 +166,19 @@ ALTER TABLE `manager`
 -- AUTO_INCREMENT for table `jobs`
 --
 ALTER TABLE `jobs`
-  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=17;
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=18;
 
 --
 -- AUTO_INCREMENT for table `manager`
 --
 ALTER TABLE `manager`
-  MODIFY `mid` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=7;
+  MODIFY `mid` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=8;
+
+--
+-- AUTO_INCREMENT for table `searched_jobs`
+--
+ALTER TABLE `searched_jobs`
+  MODIFY `id` int(11) NOT NULL AUTO_INCREMENT, AUTO_INCREMENT=9;
 
 --
 -- Constraints for dumped tables
